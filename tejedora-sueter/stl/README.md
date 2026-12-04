@@ -62,6 +62,6 @@ Archivos STL binarios de las piezas del simulador 3D de la tejedora.
 En la carpeta `codigo/stl/`:
 
 1. Construye la página: `node <teardown>/sims/build.mjs <ruta>/codigo/stl`.
-2. Extrae los archivos: `CHROMIUM=<chrome> node codigo/stl/stl-extract.mjs teardown-out/dist/stl.html <carpeta-salida>`.
+2. Extrae los archivos: `TEARDOWN=<teardown> CHROMIUM=<chrome> node codigo/stl/stl-extract.mjs teardown-out/dist/stl.html <carpeta-salida>`.
 3. Cierra los bordes abiertos: `python3 codigo/stl/tapar.py aguja_gancho.stl leva_ranura.stl aguja_completa.stl` (requiere `pip install trimesh`).
 4. Rehaz `ensamble_completo.stl` uniendo los demás archivos con trimesh, o usa el que viene aquí.

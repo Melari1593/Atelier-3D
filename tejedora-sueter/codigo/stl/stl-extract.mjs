@@ -1,6 +1,7 @@
 import {createRequire} from 'node:module';
 import fs from 'node:fs';
-const require = createRequire('/home/claude/ext/teardown/node_modules/x.js');
+// TEARDOWN: carpeta donde clonaste teardown e instalaste sus dependencias (npm install)
+const require = createRequire(`${process.env.TEARDOWN || '../teardown'}/node_modules/x.js`);
 const {chromium} = require('playwright');
 const [html, dir] = process.argv.slice(2);
 fs.mkdirSync(dir, {recursive: true});
