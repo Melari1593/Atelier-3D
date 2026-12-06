@@ -85,7 +85,7 @@ export function createConsole(app) {
   const r02 = ['SENTIDO', 'VELOCIDAD DEL CARRO', 'DESPEJE · PROFUNDIDAD'].map((l, i) => row(42, 638 + i * 22, 262, l));
 
   // ------------------------------------------------------------ 03 pieza
-  panel(1290, 112, 282, 290, 'PIEZA · SUÉTER', '03');
+  panel(1290, 112, 282, 276, 'PIEZA · SUÉTER', '03');
   const piece = add(`<svg style="position:absolute;left:1304px;top:142px" width="254" height="192"></svg>`);
   const r03 = ['ESPALDA, LARGO TEJIDO', 'ANCHO'].map((l, i) => row(1304, 350 + i * 21, 254, l));
 
@@ -104,20 +104,20 @@ export function createConsole(app) {
       x += w + 6;
     }
   };
-  panel(1290, 416, 282, 106, 'VISTAS', '04');
-  btnRow(VIEWS, VIEW_LABEL, 1304, 451);
-  panel(1290, 536, 282, 76, 'VISUALIZACIÓN', '05');
-  btnRow(DISPLAY, DISPLAY_LABEL, 1304, 571);
-  panel(1290, 626, 282, 102, 'DIAL DE PUNTADA', '06');
-  add(`<div style="position:absolute;left:1304px;top:659px;width:254px;height:28px;border-radius:5px;background:#efe6d8"></div>`);
-  btn.auto = add(`<div class="bt" style="left:1307px;top:662px;width:123px;height:22px;border:none;background:transparent">PROGRAMA · 6</div>`);
-  btn.manual = add(`<div class="bt" style="left:1432px;top:662px;width:123px;height:22px;border:none;background:transparent">A MANO</div>`);
+  panel(1290, 402, 282, 106, 'VISTAS', '04');
+  btnRow(VIEWS, VIEW_LABEL, 1304, 437);
+  panel(1290, 522, 282, 106, 'VISUALIZACIÓN', '05');
+  btnRow(DISPLAY, DISPLAY_LABEL, 1304, 557);
+  panel(1290, 642, 282, 96, 'DIAL DE PUNTADA', '06');
+  add(`<div style="position:absolute;left:1304px;top:675px;width:254px;height:28px;border-radius:5px;background:#efe6d8"></div>`);
+  btn.auto = add(`<div class="bt" style="left:1307px;top:678px;width:123px;height:22px;border:none;background:transparent">PROGRAMA · 6</div>`);
+  btn.manual = add(`<div class="bt" style="left:1432px;top:678px;width:123px;height:22px;border:none;background:transparent">A MANO</div>`);
   const MD = {x: 1328, w: 180};
-  add(`<div class="sm" style="position:absolute;left:1304px;top:704px">0</div><div class="sm" style="position:absolute;left:1514px;top:704px">10</div>`);
-  add(`<div style="position:absolute;left:${MD.x}px;top:709px;width:${MD.w}px;height:3px;background:#efe6d8;border-radius:2px"></div>`);
-  const mdFill = add(`<div style="position:absolute;left:${MD.x}px;top:709px;height:3px;background:${C.or};border-radius:2px"></div>`);
-  const mdKnob = add(`<div style="position:absolute;top:703px;width:15px;height:15px;margin-left:-7.5px;border-radius:50%;background:#fff;border:2px solid ${C.or};box-sizing:border-box"></div>`);
-  const mdVal = add(`<div class="mo" style="position:absolute;left:1534px;top:703px;font-size:10.5px;font-weight:700"></div>`);
+  add(`<div class="sm" style="position:absolute;left:1304px;top:720px">0</div><div class="sm" style="position:absolute;left:1514px;top:720px">10</div>`);
+  add(`<div style="position:absolute;left:${MD.x}px;top:725px;width:${MD.w}px;height:3px;background:#efe6d8;border-radius:2px"></div>`);
+  const mdFill = add(`<div style="position:absolute;left:${MD.x}px;top:725px;height:3px;background:${C.or};border-radius:2px"></div>`);
+  const mdKnob = add(`<div style="position:absolute;top:719px;width:15px;height:15px;margin-left:-7.5px;border-radius:50%;background:#fff;border:2px solid ${C.or};box-sizing:border-box"></div>`);
+  const mdVal = add(`<div class="mo" style="position:absolute;left:1534px;top:719px;font-size:10.5px;font-weight:700"></div>`);
 
   // ------------------------------------------------------------ 07 programa
   panel(340, 752, 700, 108, 'PROGRAMA DE TEJIDO · ESPALDA', '07');

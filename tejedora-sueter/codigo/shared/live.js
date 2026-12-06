@@ -202,14 +202,14 @@ export function runLive() {
     paused = true;
   });
   slider(ui.SP.x, ui.SP.w, 824, (k) => (speed = speedFromK(k)));
-  slider(ui.MD.x, ui.MD.w, 710, (k) => {
+  slider(ui.MD.x, ui.MD.w, 726, (k) => {
     manual = true;
     manualDial = Math.round(k * 20) / 2;
   });
   addEventListener('keydown', (e) => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
     const key = e.key.toLowerCase();
-    const v = {1: 'general', 2: 'frente', 3: 'cabezal', 4: 'boquilla', 5: 'tubo', 6: 'pieza'}[key];
+    const v = VIEWS[Number(key) - 1];
     if (v) ui.btn[v].click();
     else if (key === ' ') ui.btn.play.click();
     else if (key === 'e') ui.btn.labels.click();
